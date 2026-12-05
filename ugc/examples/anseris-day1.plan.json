@@ -1,0 +1,31 @@
+{
+  "_about": "The reference edit: Anseris 'I let AI run my money for 30 days' Day 1. 4 iPhone clips (2160x3840 HLG @60), 3 images, 2 vine booms -> 25.6 s.",
+  "clips": ["clips/IMG_0106.MOV", "clips/IMG_0108.MOV", "clips/IMG_0109.MOV", "clips/IMG_0112.MOV"],
+  "work_dir": ".ugc_work",
+  "segments": [
+    {"clip": "IMG_0106.MOV", "in": 0.24, "out": 4.16},
+    {"clip": "IMG_0108.MOV", "in": 0.00, "out": 5.98},
+    {"clip": "IMG_0109.MOV", "in": 1.20, "out": 9.80},
+    {"clip": "IMG_0112.MOV", "in": 0.00, "out": 3.95},
+    {"clip": "IMG_0112.MOV", "in": 4.72, "out": 5.70},
+    {"clip": "IMG_0112.MOV", "in": 6.02, "out": 8.20}
+  ],
+  "replacements": {"inceres": "anseris"},
+  "caption_chunks": [
+    "this is my bank account", "just two days after", "getting my first paycheck",
+    "so for the next 30 days", "i am not gonna be making", "a single money decision", "ai is gonna be making", "all of them for me",
+    "i'm using this app", "called anseris", "and it's kind of like", "a paycheck planner", "but it tells me what", "to do with every dollar",
+    "and it tells me", "i can only use $200", "before my next paycheck", "that's it?",
+    "and my friends want", "to go out this saturday", "so i asked the ai", "and it called me broke?", "i guess it's right",
+    "just follow me if you", "want to see if i can", "survive 30 days"
+  ],
+  "images": [
+    {"file": "img/IMG_8295.JPG", "at": {"word": "ai", "occurrence": 1, "offset": -0.04}, "until": "segment_end"},
+    {"file": "img/IMG_8292.PNG", "at": {"word": "anseris", "offset": 0.12}, "until": {"word": "planner"}},
+    {"file": "img/IMG_8294.PNG", "at": {"word": "broke", "offset": 0.12}, "until": {"segments": 1}}
+  ],
+  "sfx": [
+    {"file": "sfx/vine-boom.mp3", "at": {"word": "bank"}},
+    {"file": "sfx/vine-boom.mp3", "at": {"word": "broke", "offset": 0.12}}
+  ]
+}
